@@ -4,10 +4,10 @@ The intercession bundle provides some classes to prepare the Class, Methods and 
 
 For Detail information about usage follow the links :
 
- 1. [Create a class](usage/class)
- 2. [Create a property](usage/property)
- 3. [Create a method](usage/method)
- 4. [Generate code](usage/code)
+ 1. [Create a class](usage-class)
+ 2. [Create a property](usage-property)
+ 3. [Create a method](usage-method)
+ 4. [Generate code](usage-code)
 
 Here is a simple example that defines a class in a namspace. The class extends another one, implements some interfaces and uses some traits. It as a description and an author (for phpdoc)
 
