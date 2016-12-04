@@ -5,7 +5,7 @@ Welcome there !
 Here is the summary of the wiki :
 
 1. [Intercession](about-intercession)
- 1. [Definition](about-intercession#definition)
+ 1. [Principle](about-intercession#intercession-principle)
  2. [Warning](about-intercession#warning)
 2. [Installation](installation)
 3. [Usage](usage)
